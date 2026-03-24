@@ -136,7 +136,7 @@ Excel Agent/
 
 ## Commercial Use & Support
 
-For commercial licensing, custom integrations, or priority support, please contact me at example@gmsail.com
+For commercial licensing, custom integrations, or priority support, please contact me at  nezar.2023.plus@gmail.com
 
 ## License
 
