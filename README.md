@@ -1,6 +1,8 @@
 # Excel Agent
 
-Enterprise-ready open source Excel analysis powered by LangGraph and Streamlit.
+> **Status:** Experimental Multi-Agent Prototype built with **LangGraph**, **Python**, and **Streamlit** (March 2026).
+
+An open-source multi-agent tabular data analysis prototype powered by LangGraph and Streamlit.
 
 Excel Agent turns spreadsheet questions into a guided multi-agent workflow. Upload one or more Excel workbooks, ask in plain English what you need to understand, and the system profiles the data, plans the analysis, executes the work, and presents results through a simple Streamlit interface.
 
@@ -136,7 +138,7 @@ Excel Agent/
 
 ## Commercial Use & Support
 
-For commercial licensing, custom integrations, or priority support, please contact me at  nezar.2023.plus@gmail.com
+For commercial licensing, custom integrations, or priority support, please contact me at  nezxar@gmail.com
 
 ## License
 
